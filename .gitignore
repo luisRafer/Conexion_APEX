@@ -1,0 +1,14 @@
+# Ignorar Wallets de Oracle Cloud y archivos comprimidos
+Wallet_*.zip
+*.zip
+
+# Ignorar credenciales locales
+cwallet.sso
+ewallet.p12
+sqlnet.ora
+tnsnames.ora
+keystore.jks
+truststore.jks
+
+# Ignorar logs generados por SQLcl
+*.log
